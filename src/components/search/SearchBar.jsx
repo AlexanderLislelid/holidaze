@@ -9,6 +9,7 @@ export default function SearchBar() {
         aria-label="search"
         placeholder="Find your destination"
         className="w-full rounded-full border border-muted-70 py-2 pr-30 pl-4"
+        type="search"
       />
       <button
         type="submit"
