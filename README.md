@@ -1,4 +1,4 @@
-# Holidaze - Project exam 2
+# Holidaze – Project Exam 2
 
 A venue booking platform where users can browse and book holiday venues, and venue managers can list and manage their own properties. Built with Next.js and the Noroff Holidaze API as my Project Exam 2 at Noroff.
 
@@ -70,7 +70,7 @@ Holidaze is a fictional company that handles bookings for venues. The site was m
 1. Clone the repository:
 
    ```bash
-   git clone <!-- repo-url -->
+   git clone https://github.com/AlexanderLislelid/holidaze.git
    cd holidaze
    ```
 
