@@ -9,6 +9,7 @@ import { apiRequest } from "@/lib/api";
 import { useRouter } from "next/navigation";
 import SuccessToast from "../toasts/SuccessToast";
 import ConfirmationModal from "../modals/ConfirmationModal";
+import Link from "next/link";
 
 export default function BookingForm({
   bookings = [],
@@ -124,13 +125,12 @@ export default function BookingForm({
               : "Book now"}
         </button>
       ) : (
-        <button
-          type="submit"
-          className="rounded-lg bg-primary-100 px-2 py-1 text-white"
-          disabled={!accessToken}
+        <Link
+          href="/login"
+          className="rounded-lg bg-primary-100 px-2 py-1 text-center text-white"
         >
           Log in to book
-        </button>
+        </Link>
       )}
 
       <ConfirmationModal
