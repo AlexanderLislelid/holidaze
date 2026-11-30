@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d">
-  <title id="t">404 – sida finst ikkje</title>
-  <desc id="d">Ein koffert flyt aleine på havet framfor ein solnedgang som utgjer nullen i 404, med ei lita øy og eit skilt med spørsmålsteikn.</desc>
+  <title id="t">404 – page not found</title>
+  <desc id="d">A suitcase floating alone at sea in front of a sunset that forms the zero in 404, with a small island and a sign with a question mark.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#76AEDA"/>

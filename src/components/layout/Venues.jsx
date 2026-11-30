@@ -28,7 +28,7 @@ export default async function Venues({
     return (
       <p className="mx-4 my-15 text-center text-lg wrap-break-word">
         No matches found for{" "}
-        <span className="text-primary-hover">"{query}"</span>
+        <span className="text-primary-hover">&quot;{query}&quot;</span>
       </p>
     );
   }
