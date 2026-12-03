@@ -3,8 +3,8 @@
 A venue booking platform where users can browse and book holiday venues, and venue managers can list and manage their own properties. Built with Next.js and the Noroff Holidaze API as my Project Exam 2 at Noroff.
 
 <p>
-  <img src="./public/img/screenshots/screenshot-homepage.png" alt="Holidaze homepage on desktop" height="400" />
-  <img src="./public/img/screenshots/screenshot-homepage-mobile.png" alt="Holidaze homepage on mobile" height="400" />
+  <img src="./public/img/screenshots/screenshot-homepage.png" alt="Holidaze homepage on desktop" height="600" />
+  <img src="./public/img/screenshots/screenshot-homepage-mobile.png" alt="Holidaze homepage on mobile" height="600" />
 </p>
 
 ## Links
