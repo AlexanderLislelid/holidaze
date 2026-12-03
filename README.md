@@ -2,7 +2,10 @@
 
 A venue booking platform where users can browse and book holiday venues, and venue managers can list and manage their own properties. Built with Next.js and the Noroff Holidaze API as my Project Exam 2 at Noroff.
 
-![Holidaze screenshot](./public/img/screenshots/screenshot-homepage.png)
+<p>
+  <img src="./public/img/screenshots/screenshot-homepage.png" alt="Holidaze homepage on desktop" height="400" />
+  <img src="./public/img/screenshots/screenshot-homepage-mobile.png" alt="Holidaze homepage on mobile" height="400" />
+</p>
 
 ## Links
 
@@ -52,6 +55,7 @@ Holidaze is a fictional company that handles bookings for venues. The site was m
 - [Zustand](https://zustand.docs.pmnd.rs/) – state management
 - [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/) – forms and validation
 - [React DayPicker](https://daypicker.dev/) + [date-fns](https://date-fns.org/) – calendars and dates
+- [usehooks-ts](https://usehooks-ts.com/) – utility React hooks
 - [Embla Carousel](https://www.embla-carousel.com/) – image carousel
 - [Lucide](https://lucide.dev/) – icons
 - [Noroff Holidaze API](https://docs.noroff.dev/docs/v2/holidaze/bookings) – backend
