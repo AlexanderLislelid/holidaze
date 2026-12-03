@@ -28,6 +28,7 @@ export default function ImageCarousel({ images = [], altText = "" }) {
                 src={image.url}
                 alt={image.alt || `${altText} - slide ${index + 1}`}
                 fill
+                sizes="(min-width: 1200px) 1200px, 100vw"
                 className="object-cover"
                 priority={index === 0}
               />

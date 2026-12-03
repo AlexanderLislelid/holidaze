@@ -57,7 +57,7 @@ export default async function VenuePage({ params }) {
           />
         </div>
       </div>
-      <div className="relative h-80 w-full">
+      <div className="relative aspect-4/3 w-full sm:aspect-video lg:aspect-2/1">
         <ImageCarousel images={venue.media} altText={venue.name} />
       </div>
       <div className="m-4 flex items-end gap-4 border-b border-border pb-6">
