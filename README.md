@@ -47,6 +47,15 @@ Holidaze is a fictional company that handles bookings for venues. The site was m
 - [x] View bookings for each managed venue, with a calendar of booked dates and a list of guests
 - [x] Prevented from booking their own venues
 
+## Test Accounts
+
+To try the site, register your own account on the [register page](https://holidaze-fawn.vercel.app/register):
+
+- **Email:** must end with `@stud.noroff.no`.
+- **Username:** letters, numbers and underscore (`_`) only
+- **Password:** at least 8 characters
+- **Venue manager:** tick the checkbox to register as a venue manager, or leave it unticked to register as a customer. Customers can upgrade to venue manager later from their profile.
+
 ## Tech Stack
 
 - [Next.js 16](https://nextjs.org/) (App Router)
