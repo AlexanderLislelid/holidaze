@@ -41,7 +41,10 @@ export default function VenueCard({ venue }) {
         <div className="flex gap-2">
           <MapPin size={20} className="text-accent-100" />
           <p className="truncate font-medium">
-            {venue.location.address}, {venue.location.country}
+            {venue.location.address}
+            {venue.location.address && venue.location.country && ", "}
+            {venue.location.country}
+            {!venue.location.address && !venue.location.country && "Not specified"}
           </p>
         </div>
         <div className="flex gap-2">

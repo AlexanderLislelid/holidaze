@@ -28,7 +28,10 @@ export default async function VenuePage({ params }) {
               aria-label="Location"
             />
             <p>
-              {venue.location.address}, {venue.location.country}
+              {venue.location.address}
+              {venue.location.address && venue.location.country && ", "}
+              {venue.location.country}
+              {!venue.location.address && !venue.location.country && "Not specified"}
             </p>
           </div>
           <div className="flex gap-1">
