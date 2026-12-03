@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Hotel,
   House,
+  Info,
   LogIn,
   Search,
   UserPlus,
@@ -52,6 +53,13 @@ export default function Footer() {
               <Link href="/" className="inline-flex items-center gap-2">
                 <Search size={16} aria-hidden="true" />
                 Search
+              </Link>
+              <Link
+                href="/coming-soon"
+                className="inline-flex items-center gap-2"
+              >
+                <Info size={16} aria-hidden="true" />
+                About
               </Link>
             </div>
 
